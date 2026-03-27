@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>How Are You Feeling?</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      color: #333;
+    }
+
+    h1 {
+      margin-top: 50px;
+      font-size: 2.5em;
+      color: #fff;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #fff;
+      background: #4CAF50;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    button:hover {
+      background: #45a049;
+      transform: scale(1.05);
+    }
+
+    button:active {
+      transform: scale(0.95);
+    }
+  </style>
+  <script>
+    function startConversation() {
+      var answer = prompt("How are you feeling?");
+      if (answer == "I'm feeling down" || answer == "down" || answer == "sad") {
+        alert("I'm sorry to hear that. If you want to talk, I'm here for you.");
+        var ans2 = prompt("Are you feeling down because of your job?");
+        if (ans2 == "yes") {
+          alert("Work can be tough sometimes. Remember to take breaks and take care of yourself.");
+          var ans3 = prompt("Would you like some tips for managing work stress?");
+          if (ans3 == "yes") {
+            alert("Try to set boundaries, take regular breaks, and talk to someone you trust about how you're feeling.");
+          } else {
+            alert("No problem. Just remember, you're not alone!");
+          }
+        } else if (ans2 == "no") {
+          alert("Sometimes it's hard to pinpoint why we feel down. If you want to talk more, I'm here.");
+        } else {
+          alert("Thank you for sharing. If you want to talk more, I'm here.");
+        }
+      } else if (answer == "I'm feeling great" || answer == "great" || answer == "happy") {
+        alert("That's wonderful to hear! Keep up the positive vibes!");
+      } else if (answer == "I'm feeling okay" || answer == "okay" || answer == "fine") {
+        alert("Glad to hear you're doing okay. If you ever want to chat, I'm here.");
+      } else {
+        alert("Thank you for sharing how you feel.");
+      }
+    }
+  </script>
+</head>
+<body>
+  <h1>Welcome!</h1>
+  <button onclick="startConversation()">Start</button>
+</body>
+</html>
